@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lancement Officiel d'Innova-Market | Innova-Haïti</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary:#80c857; /* Bleu foncé de l'image */
+            --secondary:#5187eb;  /* Rouge de l'image */
+            --accent: #00000; /* Jaune doré */
+            --light: #FFFFFF;
+            --dark: #212121;
+            --text: #424242;
+            --gray: #757575;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .logo span {
+            background: white;
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-style: italic;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--dark);
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            background-color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+        
+        /* Main Content */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .offer-card {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-top: 5px solid var(--secondary);
+        }
+        
+        .offer-title {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .offer-description {
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        
+        .features-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+        
+        .features-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .features-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-icon {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+        
+        .mission-card {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-top: 5px solid var(--primary);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .mission-title {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .mission-text {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+        }
+        
+        .ecosystem-cta {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .ecosystem-cta strong {
+            display: block;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        
+        .website-link {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .website-link:hover {
+            background: var(--secondary);
+        }
+        
+        /* Sponsors Section */
+        .sponsors {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .sponsors-title {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .sponsor-logos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .sponsor-logo {
+            background: #f5f5f5;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            color: var(--primary);
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .contact-title {
+            color: var(--primary);
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+        }
+        
+        .contact-methods {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-method {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-icon {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: var(--gray);
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            margin-top: 50px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            .offer-card, .mission-card {
+                min-width: 100%;
+            }
+            
+            header {
+                padding: 40px 0;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <span>INNOVA-MARKET</span>
+            </div>
+            <p class="tagline">Innova-Market, premye marketplace 100% ayisyen, ki konekte machann, prestate sèvis, ak kliyan yo.</p>
+            <a href="#inscription" class="cta-button">Enskri Kounye a</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Offer Card -->
+            <div class="offer-card">
+                <h2 class="offer-title">14 jou gratis sou premye enskripsyon an</h2>
+                <p class="offer-description">Pa rate opotinite sa pou w vin elaji biznis ou.</p>
+                
+                <ul class="features-list">
+                    <li>
+                        <i class="fas fa-check-circle feature-icon"></i>
+                        <span>Entèfas senp, entwitif</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle feature-icon"></i>
+                        <span>Pèman sekirize</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle feature-icon"></i>
+                        <span>Livrezon enkli</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle feature-icon"></i>
+                        <span>Rès fonksyonalite w ap gen pou w dekouvri yo</span>
+                    </li>
+                </ul>
+                
+                <div class="ecosystem-cta">
+                    <strong>Kouri al pran plas ou nan ekosistèm nan</strong>
+                    <a href="https://www.innova-market.ht" class="website-link">www.innova-market.ht</a>
+                </div>
+            </div>
+            
+            <!-- Mission Card -->
+            <div class="mission-card">
+                <div>
+                    <h2 class="mission-title">Misyon Innova-Haïti</h2>
+                    <p class="mission-text">Innova-Haïti gen pou misyon, revolisyone biznis an Haïti.</p>
+                    <p>Nou vize kreye yon ekosistèm dijital ki pèmèt tout Ayisyen patisipe nan ekonomi modèn la, fasilite echanj antreprenè yo ak kliyan yo, epi bay tout moun aksè a yon mache ki sekirize epi ki adapte ak bezwen lokal yo.</p>
+                </div>
+                
+                <div class="ecosystem-cta">
+                    <strong>Antre nan ekosistèm nan kounye a</strong>
+                    <a href="https://www.innova-market.ht" class="website-link">Monte sou Innova-Market</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sponsors Section -->
+        <div class="sponsors">
+            <h2 class="sponsors-title">Sponnsò Ofisyèl</h2>
+            <div class="sponsor-logos">
+                <div class="sponsor-logo">Freelance-Haïti</div>
+                <div class="sponsor-logo">SaS Tech H¹</div>
+                <div class="sponsor-logo">Cominote Inova-Ayiti</div>
+            </div>
+        </div>
+        
+        <!-- Contact Section -->
+        <div class="contact" id="inscription">
+            <h2 class="contact-title">Kontakte Nou</h2>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <i class="fab fa-whatsapp contact-icon"></i>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>+509 34372781</p>
+                    </div>
+                </div>
+                <div class="contact-method">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <div>
+                        <h3>Imèl</h3>
+                        <p>info@innova-market.ht</p>
+                    </div>
+                </div>
+                <div class="contact-method">
+                    <i class="fas fa-globe contact-icon"></i>
+                    <div>
+                        <h3>Sit Entènèt</h3>
+                        <p>www.innova-market.ht</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Swiv nou sou rezo sosyo yo</h3>
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Innova-Market. Yon pwodwi Innova-Haïti. Tout dwa rezève.</p>
+        </div>
+    </footer>
+</body>
+</html>
